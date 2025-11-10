@@ -1,0 +1,145 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f9fc;
+    color: #333;
+}
+ 
+header {
+    background:#0056b3;
+    color: white;
+    padding: 25px;
+    text-align: center;}
+ 
+ 
+nav {
+    background-color: #2c2c2c;
+}
+ 
+nav ul {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+ 
+nav ul li {
+    display: inline-block;
+}
+ 
+nav ul li a{
+    color: white;
+    display: inline-block;
+    padding: 14px 25px;
+}
+ 
+nav ul li a:hover{
+    background-color: #585858;
+}
+nav ul li a.active {
+    background-color: #007bff;
+}
+ 
+.container {
+ 
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 0 15px grey;
+}
+ 
+h2 {
+    color: #0056b3;
+    border-left: 8px solid #007bff;
+    padding-left: 10px;
+}
+ 
+.main-img {
+    width: 50%;
+    border-radius: 8px;
+    margin: 15px 0;
+   
+}
+ 
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #343a40;
+    color: white;
+    font-size: 15px;
+}
+.kompanije-slike {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+ 
+        .kompanije-slike img {
+            width: 120px;
+            height: auto;
+            object-fit: contain;
+            border-radius: 8px;
+            background-color: #fff;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+ 
+        .kompanije-slike img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        /* Dugme za promjenu teme */
+.btn-theme {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 8px 15px;
+    background-color: white;
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #007bff;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-theme:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Tamna tema */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode header {
+    background-color: #0a3d91;
+}
+
+body.dark-mode nav {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode nav ul li a {
+    color: #e0e0e0;
+}
+
+body.dark-mode nav ul li a.active {
+    background-color: #0056b3;
+}
+
+body.dark-mode .container {
+    background-color: #1e1e1e;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+body.dark-mode footer {
+    background-color: #000;
+}
